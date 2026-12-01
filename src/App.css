@@ -1,0 +1,49 @@
+/* =====================================================================
+   App.css - penyesuaian tingkat aplikasi
+   (panel tema, galeri, dan gaya cetak). CSS tema ada di assets/css/.
+   ===================================================================== */
+
+/* ---------- Panel pengaturan tema ---------- */
+.demo { transition: right 0.3s ease; }
+.demo .theme-swatches { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
+.demo .swatch {
+    width: 26px;
+    height: 26px;
+    padding: 0;
+    border-radius: 50%;
+    border: 2px solid #fff;
+    box-shadow: 0 0 0 1px #ddd;
+}
+.demo .swatch:before { display: none; }
+.demo .theme-colors { display: flex; gap: 10px; }
+.demo .theme-colors label { flex: 1; display: flex; flex-direction: column; gap: 3px; font-weight: 400; }
+.demo input[type='color'] { height: 36px; padding: 2px; cursor: pointer; }
+.demo .theme-reset {
+    background: none;
+    color: #777;
+    text-decoration: underline;
+    padding: 0;
+}
+.demo .theme-reset:hover { background: none; color: var(--color2); }
+.demo .bttn { width: 100%; }
+.opendemo:focus-visible { outline: 2px solid var(--color2); }
+
+/* ---------- Galeri foto (slider + thumbnail) ---------- */
+#post-galeri .splide__slide img { display: block; margin: 0 auto; max-height: 520px; width: auto; max-width: 100%; }
+#post-galeri .lslide { background: var(--colorbg); border: 1px solid var(--colorborder); border-radius: var(--x2bradius); overflow: hidden; }
+#post-galeri .gallery-thumbs { margin-top: 10px; }
+#post-galeri .gallery-thumbs .splide__slide { opacity: 0.55; border-radius: var(--bradius); overflow: hidden; cursor: pointer; }
+#post-galeri .gallery-thumbs .splide__slide.is-active { opacity: 1; outline: 2px solid var(--color2); }
+#post-galeri .gallery-thumbs img { width: 100%; height: 100%; object-fit: cover; }
+
+/* ---------- Ikon submenu ---------- */
+nav.top-menu button.submenu-toggle i { margin: 0; width: auto; }
+
+/* ---------- Gaya cetak ---------- */
+@media print {
+    #header, #footer, #copyright, ._col2, .shareit, .scrollup, .ppdb-bttn, .demo,
+    #other-post, #komentar, .author, .tags, ._print, .lightbox { display: none !important; }
+    body { background: #fff !important; }
+    .container.two-column { display: block; }
+    .container { padding: 0; }
+}
