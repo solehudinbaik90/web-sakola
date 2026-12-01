@@ -1,0 +1,111 @@
+/* =====================================================================
+   EXTRAS - aturan khusus versi React
+   (pengganti perilaku yang di tema asli ditangani jQuery / Fancybox)
+   ===================================================================== */
+
+/* ---------- Menu navigasi ---------- */
+/* Desktop: submenu tampil saat hover / fokus keyboard */
+@media (min-width: 1081px) {
+    nav.top-menu > ul > li:hover > .sub-menu,
+    nav.top-menu > ul > li:focus-within > .sub-menu {
+        display: block;
+    }
+    nav.top-menu { display: block; }
+}
+/* Submenu terbuka lewat klik panah (mobile) */
+nav.top-menu li._active > .sub-menu {
+    display: block;
+}
+/* Menu mobile terbuka (pengganti jQuery fadeToggle) */
+@media (max-width: 1080px) {
+    nav.top-menu._open {
+        display: block;
+        animation: fadeIn 0.3s ease-in-out;
+    }
+}
+nav.top-menu li.current_page_item > a,
+nav.top-menu li.current-menu-ancestor > a {
+    color: var(--color2);
+}
+/* Tombol panah submenu: tampil seperti <span class="fas"> asli */
+nav.top-menu li > button.submenu-toggle {
+    position: absolute;
+    right: 2px;
+    top: 10px;
+    padding: 0;
+    width: auto;
+    height: auto;
+    background: none;
+    color: inherit;
+    font-size: 14px;
+    z-index: 2;
+}
+nav.top-menu li > button.submenu-toggle:before { display: none; }
+nav.top-menu > ul > li > button.submenu-toggle {
+    top: 50%;
+    transform: translateY(-50%);
+}
+nav.top-menu li > button.submenu-toggle:hover { background: none; opacity: 0.7; }
+
+/* ---------- Tombol bagikan di dalam daftar detail artikel ---------- */
+.single-content ._detail li._share { margin-left: auto; }
+.single-content ._detail li._share .shareit { margin-left: 0; }
+@media (max-width: 760px) {
+    .single-content ._detail li._share { margin-left: 0; }
+}
+
+/* ---------- Arsip ---------- */
+.filter-archive select { min-width: 200px; }
+.ppdb-help {
+    display: block;
+    margin-top: 5px;
+    color: #8a8f98;
+    font-size: 0.85em;
+}
+
+/* ---------- Lightbox (pengganti Fancybox) ---------- */
+.lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    background: rgba(0, 0, 0, 0.85);
+    animation: fadeIn 0.25s ease-in-out;
+}
+.lightbox ._frame {
+    position: relative;
+    max-width: 1000px;
+    width: 100%;
+    max-height: 100%;
+    overflow: auto;
+    background: var(--colorbg);
+    border-radius: var(--x2bradius);
+}
+.lightbox ._frame > img { display: block; width: 100%; }
+.lightbox ._frame.is-photo {
+    background: transparent;
+    width: auto;
+    overflow: visible;
+}
+.lightbox ._frame.is-photo > img {
+    max-height: calc(100vh - 80px);
+    width: auto;
+    margin: 0 auto;
+    border-radius: var(--bradius);
+}
+.lightbox ._close { z-index: 2; border: 0; border-radius: 0; }
+.lightbox ._frame.is-photo ._close {
+    top: -15px;
+    right: -15px;
+    border-radius: 50%;
+    width: 36px;
+    height: 36px;
+    font-size: 22px;
+}
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
