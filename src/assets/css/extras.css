@@ -3,6 +3,15 @@
    (pengganti perilaku yang di tema asli ditangani jQuery / Fancybox)
    ===================================================================== */
 
+/* ---------- Overlay hero ----------
+   Di tema asli nilai ini berasal dari pengaturan WordPress Customizer
+   ("Overlay Hero") yang ditulis sebagai <style> inline, bukan di theme.css.
+   Tanpa aturan ini lapisan hitam di atas gambar slide tampil 100% (layar hitam).
+   Ubah angkanya untuk menggelapkan/menerangkan gambar (0% = tanpa overlay). */
+#hero ._item:before {
+    opacity: 40%;
+}
+
 /* ---------- Menu navigasi ---------- */
 /* Desktop: submenu tampil saat hover / fokus keyboard */
 @media (min-width: 1081px) {
