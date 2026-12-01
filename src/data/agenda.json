@@ -1,0 +1,92 @@
+[
+  {
+    "slug": "upacara-lomba-peringatan-hari-kemerdekaan-ri",
+    "title": "Upacara & Lomba Peringatan Hari Kemerdekaan RI",
+    "image": "",
+    "content": "<p>Dalam rangka memperingati Hari Kemerdekaan Republik Indonesia, sekolah mengadakan berbagai kegiatan…</p>",
+    "date": {
+      "day": "Senin",
+      "date": 17,
+      "month": "Agustus",
+      "year": 2076,
+      "iso": "2076-08-17"
+    },
+    "time": "07:00 - 11:00",
+    "location": "Lapangan Sekolah"
+  },
+  {
+    "slug": "study-tour-kunjungan-industri-siswa",
+    "title": "Study Tour & Kunjungan Industri Siswa",
+    "image": "",
+    "content": "<p>Kegiatan ini bertujuan untuk memberikan pengalaman langsung kepada siswa dalam mengenal dunia industri…</p>",
+    "date": {
+      "day": "Kamis",
+      "date": 10,
+      "month": "September",
+      "year": 2076,
+      "iso": "2076-09-10"
+    },
+    "time": "06:00 - 18:00",
+    "location": "Kawasan Industri & Eduwisata"
+  },
+  {
+    "slug": "kegiatan-bakti-sosial-dan-pengabdian-masyarakat",
+    "title": "Kegiatan Bakti Sosial dan Pengabdian Masyarakat",
+    "image": "",
+    "content": "<p>Kegiatan bakti sosial ini merupakan bentuk kepedulian siswa terhadap masyarakat sekitar…</p>",
+    "date": {
+      "day": "Selasa",
+      "date": 25,
+      "month": "Agustus",
+      "year": 2076,
+      "iso": "2076-08-25"
+    },
+    "time": "07:00 - 13:00",
+    "location": "Desa Mitra Sekolah"
+  },
+  {
+    "slug": "lomba-kreativitas-siswa-tingkat-sekolah",
+    "title": "Lomba Kreativitas Siswa Tingkat Sekolah",
+    "image": "",
+    "content": "<p>Kegiatan lomba kreativitas bertujuan untuk mengembangkan bakat siswa di bidang desain, seni, dan teknologi…</p>",
+    "date": {
+      "day": "Sabtu",
+      "date": 15,
+      "month": "Agustus",
+      "year": 2076,
+      "iso": "2076-08-15"
+    },
+    "time": "08:00 - 14:00",
+    "location": "Lapangan & Ruang Multimedia"
+  },
+  {
+    "slug": "seminar-karier-dunia-industri-bersama-praktisi",
+    "title": "Seminar Karier & Dunia Industri Bersama Praktisi",
+    "image": "",
+    "content": "<p>Seminar ini menghadirkan narasumber dari dunia industri untuk memberikan wawasan karier…</p>",
+    "date": {
+      "day": "Rabu",
+      "date": 5,
+      "month": "Agustus",
+      "year": 2076,
+      "iso": "2076-08-05"
+    },
+    "time": "09:00 - 12:00",
+    "location": "Aula Utama"
+  },
+  {
+    "slug": "masa-pengenalan-lingkungan-sekolah-mpls-tahun-ajaran-2026-2027",
+    "title": "Masa Pengenalan Lingkungan Sekolah (MPLS) Tahun Ajaran 2026/2027",
+    "image": "",
+    "content": "<p>Kegiatan MPLS bertujuan untuk mengenalkan lingkungan sekolah kepada peserta didik baru… (dipersingkat)</p>",
+    "date": {
+      "day": "Sabtu",
+      "date": 18,
+      "month": "Juli",
+      "year": 2076,
+      "iso": "2076-07-18"
+    },
+    "time": "07:30 - 12:00",
+    "location": "Aula & Lingkungan Sekolah"
+  }
+]

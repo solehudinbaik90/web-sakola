@@ -1,0 +1,80 @@
+{
+  "name": "Sekolah Tak Bertuan",
+  "tagline": "Terampil, Siap Kerja, Siap Berkarya",
+  "title": "Sekolah Tak Bertuan | Terampil, Siap Kerja, Siap Berkarya",
+  "address": "Kp. Jungkel Desa Tanjakan Mekar Rt.12/Rw.5, Kec.Rajeg, Kab.Tangerang - Banten 15540",
+  "contact": [
+    {
+      "icon": "icofont-brand-whatsapp",
+      "label": "WhatsApp",
+      "value": "0887433130861",
+      "href": "https://api.whatsapp.com/send?phone=62887433130861&text=Halo,%20ada%20yang%20ingin%20saya%20tanyakan"
+    },
+    {
+      "icon": "fas fa-phone-alt",
+      "label": "Telepon",
+      "value": "021234567",
+      "href": "tel:021234567"
+    },
+    {
+      "icon": "far fa-envelope",
+      "label": "Alamat Email",
+      "value": "halo@sakola.sch.id",
+      "href": "mailto:halo@sakola.sch.id"
+    }
+  ],
+  "social": [
+    {
+      "title": "Facebook",
+      "href": "https://facebook.com/",
+      "icon": "icofont-facebook",
+      "threads": false
+    },
+    {
+      "title": "Instagram",
+      "href": "https://instagram.com/",
+      "icon": "icofont-instagram",
+      "threads": false
+    },
+    {
+      "title": "Tiktok",
+      "href": "https://tiktok.com/",
+      "icon": "icofont-tiktok",
+      "threads": false
+    },
+    {
+      "title": "Youtube",
+      "href": "https://youtube.com/",
+      "icon": "icofont-youtube-play",
+      "threads": false
+    },
+    {
+      "title": "Threads",
+      "href": "https://threads.com/",
+      "icon": "",
+      "threads": true
+    },
+    {
+      "title": "Twitter/X",
+      "href": "https://x.com/",
+      "icon": "icofont-x",
+      "threads": false
+    }
+  ],
+  "footer": {
+    "latestTitle": "Latest Post",
+    "latest": [
+      "inovasi-pembelajaran-untuk-meningkatkan-minat-belajar-siswa",
+      "pentingnya-kolaborasi-antara-sekolah-dan-dunia-usaha",
+      "cara-sekolah-mempersiapkan-siswa-menghadapi-dunia-industri",
+      "fasilitas-modern-sekolah-untuk-mendukung-pembelajaran-berkualitas",
+      "kegiatan-praktik-kerja-lapangan-pkl-dan-manfaatnya-bagi-siswa-smk"
+    ],
+    "widgetTitle": "Lorem ipsum dolor sit amet",
+    "widgetHtml": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Massa id neque aliquam vestibulum morbi blandit cursus risus. Egestas maecenas pharetra convallis posuere morbi leo. Et malesuada fames ac turpis egestas sed.</p>\n<p>Purus non enim praesent elementum facilisis leo. Id diam maecenas ultricies mi eget mauris pharetra et.</p>"
+  },
+  "sidebarWidget": {
+    "title": "Widget Area Sidebar",
+    "html": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Massa id neque aliquam vestibulum morbi blandit cursus risus. Egestas maecenas pharetra convallis posuere morbi leo. Et malesuada fames ac turpis egestas sed.</p>\n<p>Purus non enim praesent elementum facilisis leo. Id diam maecenas ultricies mi eget mauris pharetra et.</p>"
+  }
+}

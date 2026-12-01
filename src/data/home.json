@@ -1,0 +1,273 @@
+{
+  "hero": [
+    {
+      "image": "/img/slide-zekolla-1.webp",
+      "alt": "Membangun Generasi Emas Indonesia",
+      "kicker": "Sekolah Unggulan",
+      "title": "Membangun Generasi Emas Indonesia",
+      "text": "Lingkungan belajar modern dengan tenaga pendidik profesional dan program terarah untuk membentuk karakter, kompetensi, dan kesiapan karier siswa.",
+      "cta": {
+        "label": "Lihat Program Kami",
+        "to": "/program"
+      }
+    },
+    {
+      "image": "/img/slide-zekolla-2.webp",
+      "alt": "Tempat Tumbuh Bakat dan Prestasi",
+      "kicker": "Belajar & Berkarya",
+      "title": "Tempat Tumbuh Bakat dan Prestasi",
+      "text": "Kami menghadirkan pendidikan berkualitas yang mengembangkan akademik, keterampilan, dan nilai karakter untuk masa depan yang lebih cerah.",
+      "cta": {
+        "label": "Daftar Sekarang",
+        "to": "/ppdb"
+      }
+    }
+  ],
+  "stats": [
+    {
+      "value": "A",
+      "label": "Akreditasi"
+    },
+    {
+      "value": "650+",
+      "label": "Siswa"
+    },
+    {
+      "value": "150+",
+      "label": "Guru & Staf"
+    },
+    {
+      "value": "15+",
+      "label": "Ekstrakurikuler"
+    },
+    {
+      "value": "10",
+      "label": "Jurusan"
+    }
+  ],
+  "welcome": {
+    "image": "/img/kepsek.webp",
+    "kicker": "Welcome Section",
+    "title": "Sambutan Kepala Sekolah",
+    "text": "Puji syukur ke hadirat Tuhan YME atas segala rahmat dan karunia-Nya. Selamat datang di website resmi sekolah kami. Website ini kami hadirkan sebagai sarana informasi dan komunikasi antara sekolah dengan orang tua, peserta didik, serta masyarakat luas. Melalui media ini, kami berharap seluruh informasi mengenai kegiatan, prestasi, serta program pendidikan dapat tersampaikan secara transparan, cepat, dan akurat.",
+    "name": "Ir. Sherly Puspita, M.Pd",
+    "role": "Kepala Sekolah"
+  },
+  "info": {
+    "pengumuman": {
+      "title": "Pengumuman",
+      "slugs": [
+        "jadwal-ujian-akhir-semester-genap-tahun-ajaran-2025-2026",
+        "pengumuman-penerimaan-peserta-didik-baru-ppdb-tahun-ajaran-2026-2027",
+        "pengumuman-kegiatan-study-tour-dan-kunjungan-industri",
+        "pengumuman-kegiatan-bakti-sosial-dan-pengabdian-masyarakat"
+      ],
+      "moreLabel": "» Lihat Semua Pengumuman"
+    },
+    "agenda": {
+      "title": "Agenda",
+      "slugs": [
+        "masa-pengenalan-lingkungan-sekolah-mpls-tahun-ajaran-2026-2027",
+        "seminar-karier-dunia-industri-bersama-praktisi",
+        "lomba-kreativitas-siswa-tingkat-sekolah",
+        "upacara-lomba-peringatan-hari-kemerdekaan-ri",
+        "kegiatan-bakti-sosial-dan-pengabdian-masyarakat"
+      ],
+      "moreLabel": "» Lihat Semua Agenda"
+    },
+    "berita": {
+      "title": "Berita",
+      "slugs": [
+        "inovasi-pembelajaran-untuk-meningkatkan-minat-belajar-siswa",
+        "pentingnya-kolaborasi-antara-sekolah-dan-dunia-usaha"
+      ],
+      "moreLabel": "» Lihat Semua Berita"
+    }
+  },
+  "benefit": {
+    "kicker": "Benefit Section",
+    "title": "Mengapa Memilih Kami?",
+    "desc": "Berbagai keunggulan yang mendukung proses pembelajaran serta pengembangan potensi peserta didik secara optimal.",
+    "items": [
+      {
+        "icon": "fas fa-chalkboard-teacher",
+        "title": "Guru Profesional",
+        "desc": "Didampingi tenaga pendidik berpengalaman yang kompeten, komunikatif, dan fokus pada perkembangan akademik serta karakter siswa."
+      },
+      {
+        "icon": "fas fa-school",
+        "title": "Fasilitas Modern",
+        "desc": "Ruang belajar nyaman, laboratorium lengkap, dan sarana praktik memadai untuk menunjang pembelajaran teori maupun keterampilan."
+      },
+      {
+        "icon": "fas fa-book-open",
+        "title": "Kurikulum Relevan",
+        "desc": "Materi disusun mengikuti standar nasional dan kebutuhan industri agar lulusan siap melanjutkan studi atau terjun ke dunia kerja."
+      },
+      {
+        "icon": "fas fa-hands-helping",
+        "title": "Lingkungan Positif",
+        "desc": "Budaya sekolah yang disiplin, inklusif, dan suportif menciptakan suasana belajar aman, nyaman, serta mendorong prestasi."
+      },
+      {
+        "icon": "fas fa-running",
+        "title": "Ekstrakurikuler Aktif",
+        "desc": "Beragam kegiatan non-akademik membantu siswa mengembangkan minat, bakat, kepemimpinan, dan kemampuan sosial."
+      },
+      {
+        "icon": "fas fa-briefcase",
+        "title": "Dukungan Karier",
+        "desc": "Program pembinaan dan kerja sama mitra industri membantu siswa merencanakan masa depan secara terarah dan profesional."
+      }
+    ]
+  },
+  "program": {
+    "kicker": "Program Section",
+    "title": "Program Keahlian",
+    "desc": "Program keahlian unggulan kami mempersiapkan siswa menjadi tenaga profesional yang siap kerja dan siap bersaing di era digital.",
+    "slugs": [
+      "rekayasa-perangkat-lunak-rpl",
+      "teknik-kendaraan-ringan-tkr",
+      "teknik-komputer-dan-jaringan-tkj",
+      "tata-boga",
+      "teknik-sipil-dan-konstruksi",
+      "perhotelan"
+    ],
+    "moreTo": "/program",
+    "moreLabel": "Lihat Semua",
+    "image": "/img/program-hero.webp"
+  },
+  "staff": {
+    "kicker": "Staff Section",
+    "title": "Staf & Guru",
+    "desc": "Guru dan Staf sekolah kami terdiri dari tenaga profesional yang berpengalaman dan berkomitmen dalam mendukung pendidikan yang berkualitas.",
+    "slugs": [
+      "luna-moya-s-pd",
+      "hendra-wijaya",
+      "maria-natalia-s-e",
+      "rudi-hartono",
+      "dewi-lestari-s-sn",
+      "budi-santoso-s-t",
+      "siti-rahmawati-s-kom",
+      "ahmad-fauzi-s-pd"
+    ],
+    "moreTo": "/staf",
+    "moreLabel": "Lihat Semua"
+  },
+  "facilities": {
+    "kicker": "Facilities Section",
+    "title": "Fasilitas Sekolah",
+    "desc": "Fasilitas sekolah kami mencakup ruang kelas, laboratorium, dan peralatan yang memadai untuk membantu proses belajar peserta didik.",
+    "slugs": [
+      "kantin-sehat-area-istirahat",
+      "lapangan-olahraga-area-aktivitas",
+      "ruang-kelas-interaktif",
+      "laboratorium-praktik-kejuruan",
+      "perpustakaan-digital-literasi",
+      "laboratorium-komputer-modern"
+    ],
+    "moreTo": "/fasilitas",
+    "moreLabel": "Lihat Semua"
+  },
+  "ekskul": {
+    "kicker": "Ekskul Section",
+    "title": "Ekstrakulikuler",
+    "desc": "Ekstrakulikuler sekolah kami mencakup kegiatan yang menggabungkan kegiatan seni, olahraga, dan kegiatan sosial untuk meningkatkan kesejahteraan dan kesehatan peserta didik.",
+    "slugs": [
+      "english-club",
+      "paskibra",
+      "robotika",
+      "desain-grafis",
+      "pramuka",
+      "futsal"
+    ],
+    "moreTo": "/ekskul",
+    "moreLabel": "Lihat Semua"
+  },
+  "gallery": {
+    "kicker": "Gallery Section",
+    "title": "Foto & Video",
+    "desc": "Galeri sekolah kami mencakup berbagai kegiatan dan kegiatan yang dapat membantu peserta didik dalam mengenali potensi terbaiknya.",
+    "slugs": [
+      "kegiatan-class-meeting-dan-kebersamaan-siswa",
+      "lomba-kreativitas-dan-inovasi-siswa",
+      "kegiatan-bakti-sosial-dan-peduli-lingkungan",
+      "kegiatan-study-tour-dan-kunjungan-industri",
+      "perayaan-hari-kemerdekaan-republik-indonesia",
+      "peresmian-laboratorium-komputer-baru"
+    ],
+    "moreTo": "/galeri",
+    "moreLabel": "Lihat Semua"
+  },
+  "news": {
+    "kicker": "News Section",
+    "title": "Berita & Artikel",
+    "desc": "Berita dan artikel sekolah kami mencakup informasi terkini dan terbaru tentang sekolah kami.",
+    "slugs": [
+      "inovasi-pembelajaran-untuk-meningkatkan-minat-belajar-siswa",
+      "pentingnya-kolaborasi-antara-sekolah-dan-dunia-usaha",
+      "cara-sekolah-mempersiapkan-siswa-menghadapi-dunia-industri",
+      "fasilitas-modern-sekolah-untuk-mendukung-pembelajaran-berkualitas",
+      "kegiatan-praktik-kerja-lapangan-pkl-dan-manfaatnya-bagi-siswa-smk",
+      "ekstrakurikuler-sebagai-sarana-pengembangan-bakat-dan-minat-siswa",
+      "sekolah-berbasis-teknologi-menjawab-tantangan-era-digital",
+      "peran-guru-dalam-meningkatkan-kompetensi-siswa"
+    ],
+    "moreTo": "/index-berita",
+    "moreLabel": "Lihat Semua"
+  },
+  "testimonial": {
+    "kicker": "Testimonial Section",
+    "title": "Apa Kata Mereka?",
+    "desc": "Pendapat dan pengalaman dari orang tua serta peserta didik yang telah merasakan layanan pendidikan di sekolah kami.",
+    "items": [
+      {
+        "image": "/img/testi-1.webp",
+        "name": "Laura Silvia",
+        "label": "Alumni Angkatan 2022",
+        "text": "Sekolah ini memberikan pengalaman belajar yang menyenangkan sekaligus menantang. Dukungan guru serta berbagai kegiatan ekstrakurikuler membantu saya mengembangkan kepercayaan diri dan kemampuan kepemimpinan yang sangat bermanfaat hingga jenjang pendidikan berikutnya."
+      },
+      {
+        "image": "/img/testi-2.webp",
+        "name": "Ibu Sari Wulandari",
+        "label": "Orang Tua Siswa Kelas IX",
+        "text": "Komunikasi antara sekolah dan orang tua berjalan dengan sangat baik. Informasi mengenai perkembangan akademik maupun kegiatan sekolah selalu disampaikan secara jelas dan transparan. Kami merasa menjadi bagian dari komunitas pendidikan yang saling mendukung. Terima kasih atas dukungan dan pengajaran yang telah diberikan."
+      },
+      {
+        "image": "/img/testi-3.webp",
+        "name": "Dimas Pratama",
+        "label": "Alumni Angkatan 2021",
+        "text": "Selama bersekolah di sini, saya tidak hanya mendapatkan ilmu pengetahuan, tetapi juga pembinaan karakter dan motivasi untuk terus berkembang. Dukungan guru yang inspiratif serta suasana belajar yang kondusif membantu saya lebih siap menghadapi tantangan di jenjang pendidikan selanjutnya. Terbaik..!!!"
+      },
+      {
+        "image": "/img/testi-4.webp",
+        "name": "Bapak Andi Wijaya",
+        "label": "Orang Tua Alumni 2023",
+        "text": "Kami sangat bersyukur anak kami dapat menempuh pendidikan di sekolah ini. Selain prestasi akademik yang meningkat, kami juga melihat perkembangan karakter dan rasa tanggung jawab yang semakin baik. Lingkungan sekolah yang aman dan guru yang peduli menjadi nilai tambah yang luar biasa bagi kami sebagai orang tua."
+      }
+    ]
+  },
+  "partners": [
+    "/uploads/2026/04/partner-11.webp",
+    "/uploads/2026/04/partner-10.webp",
+    "/uploads/2026/04/partner-9.webp",
+    "/uploads/2026/04/partner-8.webp",
+    "/uploads/2026/04/partner-7.webp",
+    "/uploads/2026/04/partner-6.webp",
+    "/uploads/2026/04/partner-5.webp",
+    "/uploads/2026/04/partner-4.webp",
+    "/uploads/2026/04/partner-3.webp",
+    "/uploads/2026/04/partner-2.webp",
+    "/uploads/2026/04/partner-1.webp"
+  ],
+  "cta": {
+    "kicker": "CTA Section",
+    "title": "Pendaftaran Peserta Didik Baru",
+    "desc": "Informasi lengkap mengenai jadwal, persyaratan, dan alur pendaftaran tersedia di sini.",
+    "image": "/img/cta-hero.webp",
+    "button": {
+      "label": "Selengkapnya",
+      "to": "/ppdb"
+    }
+  }
+}

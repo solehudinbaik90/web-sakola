@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "edukasi",
+    "name": "Edukasi"
+  },
+  {
+    "slug": "industri",
+    "name": "Industri"
+  },
+  {
+    "slug": "karier",
+    "name": "Karier"
+  },
+  {
+    "slug": "kegiatan",
+    "name": "Kegiatan"
+  },
+  {
+    "slug": "pendidikan",
+    "name": "Pendidikan"
+  },
+  {
+    "slug": "sekolah-modern",
+    "name": "Sekolah Modern"
+  },
+  {
+    "slug": "teknologi",
+    "name": "Teknologi"
+  },
+  {
+    "slug": "tips",
+    "name": "Tips"
+  }
+]
