@@ -13,7 +13,7 @@ export default function Footer() {
         <div className="flexcon column gap-30">
           <div className="widget-sekolah widgets">
             <div className="_content flexcon column gap-20">
-              <img className="_logo" src="/img/logo-white.webp" width="390" height="70" alt={`Logo ${site.name}`} />
+              <img className="_logo" src="/img/logo-white.png" width="390" height="70" alt={`Logo ${site.name}`} />
               <ul className="flexcon column nolist">
                 <li className="flexcon align-start gap-10">
                   <i className="fas fa-map-marked-alt" style={{ marginTop: 4 }} /> {site.address}
