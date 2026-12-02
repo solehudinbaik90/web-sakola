@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 
-const MIN_MS = 800; // tampil minimal (agar animasi buku sempat terlihat)
+const MIN_MS = 500; // tampil minimal (agar animasi buku sempat terlihat)
 const MAX_MS = 2500; // batas aman bila event "load" tidak kunjung datang
 const FADE_MS = 500; // lamanya animasi menghilang (samakan dengan preloader.css)
 
