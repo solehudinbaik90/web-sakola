@@ -3,23 +3,88 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Terapkan mode gelap & warna tema tersimpan SEBELUM render pertama (mencegah kilatan warna pada preloader) -->
+    <script>
+      (function () {
+        try {
+          var d = document.documentElement;
+          if (localStorage.getItem('zekolla_dark') === '1') d.setAttribute('data-theme', 'dark');
+          var t = JSON.parse(localStorage.getItem('zekolla_theme') || '{}');
+          if (t.color1) d.style.setProperty('--color1', t.color1);
+          if (t.color2) d.style.setProperty('--color2', t.color2);
+        } catch (e) {}
+        // Pengaman: bila aplikasi gagal dimuat, sembunyikan preloader setelah 10 detik
+        setTimeout(function () {
+          var el = document.getElementById('app-preloader');
+          if (el && !el.dataset.managed) el.style.display = 'none';
+        }, 10000);
+      })();
+    </script>
+    <noscript><style>#app-preloader{display:none!important}</style></noscript>
+
     <meta name="description" content="Sekolah Tak Bertuan - Terampil, Siap Kerja, Siap Berkarya. Website resmi sekolah: program keahlian, fasilitas, ekstrakurikuler, berita, dan pendaftaran peserta didik baru." />
     <meta name="theme-color" content="#0155A3" />
     <link rel="icon" type="image/png" href="/img/favicon.png" />
-    <title>SMK Nusantara | Terampil, Siap Kerja, Siap Berkarya</title>
+    <title>Sekolah Tak Bertuan | Terampil, Siap Kerja, Siap Berkarya</title>
 
     <!-- Font utama (Inter). Font lain dimuat otomatis saat dipilih di panel pengaturan tema -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-    <!-- Font Awesome 5.15.4 (lokal) -->
+    <!-- Font Awesome 5.15.4 (lokal, sama seperti tema asli) -->
     <link rel="stylesheet" href="/libs/fontawesome/fontawesome.min.css" />
 
-    <!-- IcoFont (ikon sosial media) -->
+    <!-- IcoFont (ikon sosial media) - disalin dari tema asli -->
     <link rel="stylesheet" href="/libs/icofont/icofont.min.css" />
+
+    <!-- Preloader statis: CSS kritis ditaruh inline agar tampil seketika, sebelum bundle CSS/JS termuat.
+         Satu-satunya sumber gaya preloader (komponen React memakai kelas yang sama). -->
+    <style>
+      .preloader{--pl-bg:#fff;--pl-surface:#fff;--pl-border:#e3e7ed;--pl-c1:var(--color1,#0155a3);--pl-c2:var(--color2,#f59e0b);--pl-name:var(--pl-c1);
+        position:fixed;inset:0;z-index:2000;display:flex;align-items:center;justify-content:center;background:var(--pl-bg);
+        font-family:'Inter',sans-serif;opacity:1;visibility:visible;transition:opacity .5s ease,visibility .5s ease}
+      html[data-theme='dark'] .preloader{--pl-bg:#0e1522;--pl-surface:#18212f;--pl-border:#2a3649;--pl-name:color-mix(in srgb,var(--pl-c1) 55%,#fff)}
+      .preloader._leaving{opacity:0;visibility:hidden;pointer-events:none}
+      .preloader__inner{display:flex;flex-direction:column;align-items:center;gap:18px}
+      .preloader__book{width:120px;height:80px;overflow:visible;filter:drop-shadow(0 6px 10px rgba(0,0,0,.15));animation:pl-float 2.4s ease-in-out infinite}
+      .preloader .book-cover{fill:var(--pl-c1)}
+      .preloader .book-page{fill:var(--pl-surface);stroke:var(--pl-border);stroke-width:1}
+      .preloader .book-lines{fill:none;stroke:var(--pl-border);stroke-width:2;stroke-linecap:round}
+      .preloader .book-spine{fill:none;stroke:var(--pl-c1);stroke-width:1.5}
+      .preloader .book-flip{fill:var(--pl-surface);stroke:var(--pl-c2);stroke-width:1.5;transform-origin:60px 40px;opacity:0;animation:pl-flip 1.5s ease-in-out infinite}
+      .preloader .book-flip.f2{animation-delay:.25s}
+      .preloader .book-flip.f3{animation-delay:.5s}
+      .preloader__name{font-weight:700;font-size:1.15em;letter-spacing:.04em;color:var(--pl-name)}
+      .preloader__bar{width:140px;height:4px;overflow:hidden;border-radius:4px;background:var(--pl-border)}
+      .preloader__bar span{display:block;width:40%;height:100%;border-radius:4px;background:linear-gradient(90deg,var(--pl-c1),var(--pl-c2));animation:pl-bar 1.2s ease-in-out infinite}
+      .preloader__sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);border:0;white-space:nowrap}
+      @keyframes pl-flip{0%{transform:scaleX(1);opacity:1}45%{transform:scaleX(0);opacity:1}90%{transform:scaleX(-1);opacity:1}100%{transform:scaleX(-1);opacity:0}}
+      @keyframes pl-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+      @keyframes pl-bar{0%{transform:translateX(-100%)}100%{transform:translateX(350%)}}
+      @media (prefers-reduced-motion:reduce){.preloader__book{animation:none}.preloader .book-flip{animation-duration:3s}.preloader__bar span{animation-duration:2.4s}}
+      @media print{.preloader{display:none!important}}
+    </style>
   </head>
   <body>
+    <!-- Preloader statis (dikendalikan oleh komponen React <Preloader /> setelah aplikasi siap) -->
+    <div id="app-preloader" class="preloader" role="status" aria-live="polite" aria-busy="true">
+      <div class="preloader__inner">
+        <svg class="preloader__book" viewBox="0 0 120 80" width="120" height="80" aria-hidden="true" focusable="false">
+          <path class="book-cover" d="M60 12 C 44 4, 20 4, 6 10 L6 68 C 20 62, 44 62, 60 71 C 76 62, 100 62, 114 68 L114 10 C 100 4, 76 4, 60 12 Z" />
+          <path class="book-page" d="M60 17 C 47 10, 27 10, 14 15 L14 61 C 27 56, 47 56, 60 63 Z" />
+          <path class="book-page" d="M60 17 C 73 10, 93 10, 106 15 L106 61 C 93 56, 73 56, 60 63 Z" />
+          <path class="book-lines" d="M22 25 C 31 22, 43 22, 52 26 M22 33 C 31 30, 43 30, 52 34 M22 41 C 31 38, 43 38, 52 42" />
+          <path class="book-flip f1" d="M60 17 C 73 10, 93 10, 106 15 L106 61 C 93 56, 73 56, 60 63 Z" />
+          <path class="book-flip f2" d="M60 17 C 73 10, 93 10, 106 15 L106 61 C 93 56, 73 56, 60 63 Z" />
+          <path class="book-flip f3" d="M60 17 C 73 10, 93 10, 106 15 L106 61 C 93 56, 73 56, 60 63 Z" />
+          <path class="book-spine" d="M60 12 L60 71" />
+        </svg>
+        <div class="preloader__name">SMK Nusantara</div>
+        <div class="preloader__bar" aria-hidden="true"><span></span></div>
+        <span class="preloader__sr">Memuat halaman…</span>
+      </div>
+    </div>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
