@@ -44,7 +44,7 @@ export default function Header() {
             </>
           ) : (
             <Link className="logo-img" to="/">
-              <img className="logo-web" src={dark ? '/img/logo-white.webp' : '/img/logo.webp'} alt={`${site.name} logo`} width="390" height="70" />
+              <img className="logo-web" src={dark ? '/img/logo-white.png' : '/img/logo.png'} alt={`${site.name} logo`} width="390" height="70" />
             </Link>
           )}
         </div>
